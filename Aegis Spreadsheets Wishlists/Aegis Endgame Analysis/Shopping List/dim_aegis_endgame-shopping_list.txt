@@ -2,10 +2,10 @@ title:Aegis's Endgame Shopping List
 description:Listing the most relevant Endgame Weapons at the moment.
 
 //Celestial Nighthawk
-//notes:Aegis Endgame Shopping {high Priority} - Role: hunter DPS
-dimwishlist:item=1667080810&perks=544009373,
-dimwishlist:item=1321354573&perks=544009373,
-dimwishlist:item=3960926756&perks=544009373,
+//notes:Aegis Endgame Shopping {high Priority} - Role: hunter DPS. Look for Powerhouse + class
+dimwishlist:item=3960926756&perks=544009373
+dimwishlist:item=1321354573&perks=544009373
+dimwishlist:item=1667080810&perks=544009373
 
 
 //Refurbished A499
@@ -54,18 +54,18 @@ dimwishlist:item=4062069077&perks=1546637391,1771339417
 
 //Mint Retrograde
 //notes:Aegis Endgame Shopping {high Priority} - Role: kinetic rocket pulse
-dimwishlist:item=42435996&perks=2859149211,3081867624
-dimwishlist:item=42435996&perks=2859149211,2396489472
-dimwishlist:item=42435996&perks=2859149211,923806249
-dimwishlist:item=42435996&perks=831391274,3081867624
-dimwishlist:item=42435996&perks=831391274,2396489472
-dimwishlist:item=42435996&perks=831391274,923806249
 dimwishlist:item=3285784871&perks=2869569095,3081867624
 dimwishlist:item=3285784871&perks=2869569095,2396489472
 dimwishlist:item=3285784871&perks=2859149211,3081867624
 dimwishlist:item=3285784871&perks=2859149211,2396489472
 dimwishlist:item=3285784871&perks=831391274,3081867624
 dimwishlist:item=3285784871&perks=831391274,2396489472
+dimwishlist:item=42435996&perks=2859149211,3081867624
+dimwishlist:item=42435996&perks=2859149211,2396489472
+dimwishlist:item=42435996&perks=2859149211,923806249
+dimwishlist:item=42435996&perks=831391274,3081867624
+dimwishlist:item=42435996&perks=831391274,2396489472
+dimwishlist:item=42435996&perks=831391274,923806249
 dimwishlist:item=1715391576&perks=2869569095,3081867624
 dimwishlist:item=1715391576&perks=2869569095,2396489472
 dimwishlist:item=1715391576&perks=2859149211,3081867624
@@ -76,15 +76,6 @@ dimwishlist:item=1715391576&perks=831391274,2396489472
 
 //Veillantif-D
 //notes:Aegis Endgame Shopping {high Priority} - Role: energy rocket pulse
-dimwishlist:item=1361871430&perks=1421772400,4293542123
-dimwishlist:item=1361871430&perks=1421772400,2109543898
-dimwishlist:item=1361871430&perks=1421772400,2890807135
-dimwishlist:item=1361871430&perks=3017780555,4293542123
-dimwishlist:item=1361871430&perks=3017780555,2109543898
-dimwishlist:item=1361871430&perks=3017780555,2890807135
-dimwishlist:item=1361871430&perks=1017229899,4293542123
-dimwishlist:item=1361871430&perks=1017229899,2109543898
-dimwishlist:item=1361871430&perks=1017229899,2890807135
 dimwishlist:item=406384293&perks=1421772400,4293542123
 dimwishlist:item=406384293&perks=1421772400,2109543898
 dimwishlist:item=406384293&perks=1421772400,2890807135
@@ -94,66 +85,72 @@ dimwishlist:item=406384293&perks=3017780555,2890807135
 dimwishlist:item=406384293&perks=1017229899,4293542123
 dimwishlist:item=406384293&perks=1017229899,2109543898
 dimwishlist:item=406384293&perks=1017229899,2890807135
+dimwishlist:item=1361871430&perks=1421772400,4293542123
+dimwishlist:item=1361871430&perks=1421772400,2109543898
+dimwishlist:item=1361871430&perks=1421772400,2890807135
+dimwishlist:item=1361871430&perks=3017780555,4293542123
+dimwishlist:item=1361871430&perks=3017780555,2109543898
+dimwishlist:item=1361871430&perks=3017780555,2890807135
+dimwishlist:item=1361871430&perks=1017229899,4293542123
+dimwishlist:item=1361871430&perks=1017229899,2109543898
+dimwishlist:item=1361871430&perks=1017229899,2890807135
 
 
 //Still Hunt
 //notes:Aegis Endgame Shopping {high Priority} - Role: exotic burst special
-dimwishlist:item=2905188646&perks=,
+dimwishlist:item=2905188646
 
 
 //Tractor Cannon
 //notes:Aegis Endgame Shopping {high Priority} - Role: exotic debuff
-dimwishlist:item=3580904581&perks=,
+dimwishlist:item=3580904581
 
 
 //Gjallarhorn
 //notes:Aegis Endgame Shopping {high Priority} - Role: exotic DPS buff
-dimwishlist:item=1363886209&perks=,
+dimwishlist:item=1363886209
 
 
 //Choir of One
 //notes:Aegis Endgame Shopping {high Priority} - Role: exotic roam
-dimwishlist:item=3698448090&perks=1931951170,
+dimwishlist:item=3698448090&perks=1931951170
 
 
 //Truth
 //notes:Aegis Endgame Shopping {high Priority} - Role: exotic sustained heavy
-dimwishlist:item=1201830623&perks=,
+dimwishlist:item=1201830623
 
 
 //Relativism
-//notes:Aegis Endgame Shopping {medium Priority} - Role: hunter roam
-dimwishlist:item=2809120022&perks=2230428468,
-dimwishlist:item=2809120022&perks=1807652646,
-dimwishlist:item=2809120022&perks=1687144140,
-dimwishlist:item=2809120022&perks=544009373,
+//notes:Aegis Endgame Shopping {medium Priority} - Role: hunter roam. Look for Specialist/Gunner/Skirmisher/Powerhouse
+dimwishlist:item=2809120022&perks=2230428468
+dimwishlist:item=2809120022&perks=544009373
+dimwishlist:item=2809120022&perks=1687144140
+dimwishlist:item=2809120022&perks=1807652646
 
 
 //Wormgod Caress
-//notes:Aegis Endgame Shopping {medium Priority} - Role: titan roam
-dimwishlist:item=809007411&perks=1687144140,
-dimwishlist:item=809007411&perks=1619668808,
-dimwishlist:item=809007411&perks=4227065942,
-dimwishlist:item=1734844651&perks=1687144140,
-dimwishlist:item=1734844651&perks=1619668808,
-dimwishlist:item=1734844651&perks=4227065942,
-dimwishlist:item=1203306856&perks=1687144140,
-dimwishlist:item=1203306856&perks=1619668808,
-dimwishlist:item=1203306856&perks=4227065942,
+//notes:Aegis Endgame Shopping {medium Priority} - Role: titan roam. Look for Skirmisher/Paragon + super
+dimwishlist:item=809007411&perks=4227065942
+dimwishlist:item=809007411&perks=1687144140
+dimwishlist:item=1203306856&perks=4227065942
+dimwishlist:item=1203306856&perks=1687144140
+dimwishlist:item=1734844651&perks=4227065942
+dimwishlist:item=1734844651&perks=1687144140
 
 
 //Verity's Brow
-//notes:Aegis Endgame Shopping {medium Priority} - Role: warlock roam
-dimwishlist:item=2897117448&perks=1807652646,
-dimwishlist:item=2428181146&perks=1807652646,
-dimwishlist:item=2553961985&perks=1807652646,
+//notes:Aegis Endgame Shopping {medium Priority} - Role: warlock roam. Look for Gunner + super
+dimwishlist:item=2428181146&perks=1807652646
+dimwishlist:item=2553961985&perks=1807652646
+dimwishlist:item=2897117448&perks=1807652646
 
 
 //Sanguine Alchemy
-//notes:Aegis Endgame Shopping {medium Priority} - Role: warlock DPS
-dimwishlist:item=2422973183&perks=544009373,
-dimwishlist:item=3070555693&perks=544009373,
-dimwishlist:item=2966741808&perks=544009373,
+//notes:Aegis Endgame Shopping {medium Priority} - Role: warlock DPS. Look for Powerhouse + class
+dimwishlist:item=2422973183&perks=544009373
+dimwishlist:item=2966741808&perks=544009373
+dimwishlist:item=3070555693&perks=544009373
 
 
 //A Good Shout
@@ -166,15 +163,6 @@ dimwishlist:item=649691506&perks=3987942396,2551157718
 
 //Threat Level
 //notes:Aegis Endgame Shopping {medium Priority} - Role: kinetic DPS shotgun
-dimwishlist:item=1523151869&perks=3751912585,1226351311
-dimwishlist:item=1523151869&perks=3751912585,2360754333
-dimwishlist:item=1523151869&perks=3751912585,3640170453
-dimwishlist:item=1523151869&perks=2679249093,1226351311
-dimwishlist:item=1523151869&perks=2679249093,2360754333
-dimwishlist:item=1523151869&perks=2679249093,3640170453
-dimwishlist:item=1523151869&perks=1556840489,1226351311
-dimwishlist:item=1523151869&perks=1556840489,2360754333
-dimwishlist:item=1523151869&perks=1556840489,3640170453
 dimwishlist:item=950894542&perks=3751912585,1226351311
 dimwishlist:item=950894542&perks=3751912585,2360754333
 dimwishlist:item=950894542&perks=3751912585,3640170453
@@ -184,12 +172,20 @@ dimwishlist:item=950894542&perks=2679249093,3640170453
 dimwishlist:item=950894542&perks=1556840489,1226351311
 dimwishlist:item=950894542&perks=1556840489,2360754333
 dimwishlist:item=950894542&perks=1556840489,3640170453
+dimwishlist:item=1523151869&perks=3751912585,1226351311
+dimwishlist:item=1523151869&perks=3751912585,2360754333
+dimwishlist:item=1523151869&perks=3751912585,3640170453
+dimwishlist:item=1523151869&perks=2679249093,1226351311
+dimwishlist:item=1523151869&perks=2679249093,2360754333
+dimwishlist:item=1523151869&perks=2679249093,3640170453
+dimwishlist:item=1523151869&perks=1556840489,1226351311
+dimwishlist:item=1523151869&perks=1556840489,2360754333
+dimwishlist:item=1523151869&perks=1556840489,3640170453
 
 
 //Found Verdict
 //notes:Aegis Endgame Shopping {medium Priority} - Role: energy DPS shotgun
 dimwishlist:item=3197270240&perks=3418782618,2679249093
-dimwishlist:item=631439337&perks=3418782618,2679249093
 dimwishlist:item=694500607&perks=3764420437,2360754333
 dimwishlist:item=694500607&perks=3764420437,2679249093
 dimwishlist:item=694500607&perks=3764420437,654512643
@@ -199,6 +195,7 @@ dimwishlist:item=694500607&perks=3978468247,654512643
 dimwishlist:item=694500607&perks=3418782618,2360754333
 dimwishlist:item=694500607&perks=3418782618,2679249093
 dimwishlist:item=694500607&perks=3418782618,654512643
+dimwishlist:item=631439337&perks=3418782618,2679249093
 dimwishlist:item=851296754&perks=3764420437,2360754333
 dimwishlist:item=851296754&perks=3764420437,2679249093
 dimwishlist:item=851296754&perks=3764420437,654512643
@@ -229,28 +226,28 @@ dimwishlist:item=3922217119&perks=776531651,2048641572
 dimwishlist:item=3922217119&perks=776531651,1134488199
 dimwishlist:item=3922217119&perks=3700496672,2048641572
 dimwishlist:item=3922217119&perks=3700496672,1134488199
-dimwishlist:item=2697143634&perks=776531651,2048641572
-dimwishlist:item=2697143634&perks=776531651,1134488199
-dimwishlist:item=2697143634&perks=3700496672,2048641572
-dimwishlist:item=2697143634&perks=3700496672,1134488199
-dimwishlist:item=924095500&perks=776531651,2048641572
-dimwishlist:item=924095500&perks=776531651,3708227201
-dimwishlist:item=924095500&perks=776531651,1134488199
-dimwishlist:item=924095500&perks=1421772400,2048641572
-dimwishlist:item=924095500&perks=1421772400,3708227201
-dimwishlist:item=924095500&perks=1421772400,1134488199
 dimwishlist:item=837298567&perks=776531651,2048641572
 dimwishlist:item=837298567&perks=776531651,3708227201
 dimwishlist:item=837298567&perks=776531651,1134488199
 dimwishlist:item=837298567&perks=1421772400,2048641572
 dimwishlist:item=837298567&perks=1421772400,3708227201
 dimwishlist:item=837298567&perks=1421772400,1134488199
+dimwishlist:item=924095500&perks=776531651,2048641572
+dimwishlist:item=924095500&perks=776531651,3708227201
+dimwishlist:item=924095500&perks=776531651,1134488199
+dimwishlist:item=924095500&perks=1421772400,2048641572
+dimwishlist:item=924095500&perks=1421772400,3708227201
+dimwishlist:item=924095500&perks=1421772400,1134488199
+dimwishlist:item=2697143634&perks=776531651,2048641572
+dimwishlist:item=2697143634&perks=776531651,1134488199
+dimwishlist:item=2697143634&perks=3700496672,2048641572
+dimwishlist:item=2697143634&perks=3700496672,1134488199
 
 
 //Vulpecula
 //notes:Aegis Endgame Shopping {medium Priority} - Role: kinetic StL primary
-dimwishlist:item=1622998472&perks=3700496672,3038247973
 dimwishlist:item=3245446311&perks=3700496672,3038247973
+dimwishlist:item=1622998472&perks=3700496672,3038247973
 
 
 //Lotus-Eater
@@ -263,16 +260,16 @@ dimwishlist:item=2697143634&perks=3700496672,2048641572
 
 //Unsworn
 //notes:Aegis Endgame Shopping {medium Priority} - Role: kinetic trace
-dimwishlist:item=1303313141&perks=3700496672,831391274
-dimwishlist:item=1303313141&perks=3700496672,4198902903
-dimwishlist:item=1303313141&perks=960997401,831391274
-dimwishlist:item=1303313141&perks=960997401,4198902903
 dimwishlist:item=3462679024&perks=3700496672,3640170453
 dimwishlist:item=3462679024&perks=3700496672,831391274
 dimwishlist:item=3462679024&perks=3700496672,4198902903
 dimwishlist:item=3462679024&perks=960997401,3640170453
 dimwishlist:item=3462679024&perks=960997401,831391274
 dimwishlist:item=3462679024&perks=960997401,4198902903
+dimwishlist:item=1303313141&perks=3700496672,831391274
+dimwishlist:item=1303313141&perks=3700496672,4198902903
+dimwishlist:item=1303313141&perks=960997401,831391274
+dimwishlist:item=1303313141&perks=960997401,4198902903
 
 
 //Chronophage
@@ -291,19 +288,6 @@ dimwishlist:item=1572604081&perks=1421772400,1439600632
 
 //Falling Guillotine
 //notes:Aegis Endgame Shopping {medium Priority} (BRAVE version) - Role: movement sword
-dimwishlist:item=614426548&perks=1749209109,3708227201
-dimwishlist:item=1815105249&perks=243981275,2077819806
-dimwishlist:item=1815105249&perks=243981275,3708227201
-dimwishlist:item=1815105249&perks=1749209109,2077819806
-dimwishlist:item=1815105249&perks=1749209109,3708227201
-dimwishlist:item=1815105249&perks=4104185692,2077819806
-dimwishlist:item=1815105249&perks=4104185692,3708227201
-dimwishlist:item=243425374&perks=243981275,2077819806
-dimwishlist:item=243425374&perks=243981275,3708227201
-dimwishlist:item=243425374&perks=1749209109,2077819806
-dimwishlist:item=243425374&perks=1749209109,3708227201
-dimwishlist:item=243425374&perks=4104185692,2077819806
-dimwishlist:item=243425374&perks=4104185692,3708227201
 dimwishlist:item=2480871539&perks=243981275,2077819806
 dimwishlist:item=2480871539&perks=243981275,1089671869
 dimwishlist:item=2480871539&perks=243981275,3708227201
@@ -313,27 +297,36 @@ dimwishlist:item=2480871539&perks=1749209109,3708227201
 dimwishlist:item=2480871539&perks=4104185692,2077819806
 dimwishlist:item=2480871539&perks=4104185692,1089671869
 dimwishlist:item=2480871539&perks=4104185692,3708227201
+dimwishlist:item=243425374&perks=243981275,2077819806
+dimwishlist:item=243425374&perks=243981275,3708227201
+dimwishlist:item=243425374&perks=1749209109,2077819806
+dimwishlist:item=243425374&perks=1749209109,3708227201
+dimwishlist:item=243425374&perks=4104185692,2077819806
+dimwishlist:item=243425374&perks=4104185692,3708227201
+dimwishlist:item=614426548&perks=1749209109,3708227201
+dimwishlist:item=1815105249&perks=243981275,2077819806
+dimwishlist:item=1815105249&perks=243981275,3708227201
+dimwishlist:item=1815105249&perks=1749209109,2077819806
+dimwishlist:item=1815105249&perks=1749209109,3708227201
+dimwishlist:item=1815105249&perks=4104185692,2077819806
+dimwishlist:item=1815105249&perks=4104185692,3708227201
 
 
 //Parasite
 //notes:Aegis Endgame Shopping {medium Priority} - Role: exotic burst heavy
-dimwishlist:item=2812324400&perks=,
+dimwishlist:item=2812324400
 
 
 //Cuirass of the Falling Star
-//notes:Aegis Endgame Shopping {low Priority} - Role: titan DPS
-dimwishlist:item=2321120637&perks=544009373,
-dimwishlist:item=4057875770&perks=544009373,
+//notes:Aegis Endgame Shopping {low Priority} - Role: titan DPS. Look for Powerhouse + class
+dimwishlist:item=2321120637&perks=544009373
+dimwishlist:item=4057875770&perks=544009373
 
 
 //Perfect Paradox
 //notes:Aegis Endgame Shopping {low Priority} - Role: 12P shotgun
 dimwishlist:item=3393519051&perks=4071163871,2679249093
 dimwishlist:item=3393519051&perks=4071163871,2360754333
-dimwishlist:item=1298672084&perks=691659142,2679249093
-dimwishlist:item=1298672084&perks=691659142,2360754333
-dimwishlist:item=1298672084&perks=4071163871,2679249093
-dimwishlist:item=1298672084&perks=4071163871,2360754333
 dimwishlist:item=4108648762&perks=691659142,2679249093
 dimwishlist:item=4108648762&perks=691659142,2360754333
 dimwishlist:item=4108648762&perks=691659142,1226351311
@@ -343,6 +336,10 @@ dimwishlist:item=4108648762&perks=1517798362,1226351311
 dimwishlist:item=4108648762&perks=4071163871,2679249093
 dimwishlist:item=4108648762&perks=4071163871,2360754333
 dimwishlist:item=4108648762&perks=4071163871,1226351311
+dimwishlist:item=1298672084&perks=691659142,2679249093
+dimwishlist:item=1298672084&perks=691659142,2360754333
+dimwishlist:item=1298672084&perks=4071163871,2679249093
+dimwishlist:item=1298672084&perks=4071163871,2360754333
 
 
 //Bellowing Giant
@@ -355,10 +352,6 @@ dimwishlist:item=1889005379&perks=3643424744,1439600632
 
 //Edge Transit
 //notes:Aegis Endgame Shopping {low Priority} - Role: DPS drum GL
-dimwishlist:item=568611923&perks=3751912585,3194351027
-dimwishlist:item=568611923&perks=3751912585,3078487919
-dimwishlist:item=568611923&perks=2396489472,3194351027
-dimwishlist:item=568611923&perks=2396489472,3078487919
 dimwishlist:item=2228325504&perks=3751912585,3194351027
 dimwishlist:item=2228325504&perks=3751912585,3078487919
 dimwishlist:item=2228325504&perks=2396489472,3194351027
@@ -372,6 +365,10 @@ dimwishlist:item=3736001863&perks=3987942396,1089671869
 dimwishlist:item=3736001863&perks=2396489472,3194351027
 dimwishlist:item=3736001863&perks=2396489472,3078487919
 dimwishlist:item=3736001863&perks=2396489472,1089671869
+dimwishlist:item=568611923&perks=3751912585,3194351027
+dimwishlist:item=568611923&perks=3751912585,3078487919
+dimwishlist:item=568611923&perks=2396489472,3194351027
+dimwishlist:item=568611923&perks=2396489472,3078487919
 
 
 //Bequest
@@ -435,12 +432,6 @@ dimwishlist:item=3718184802&perks=1955165503,2922950962
 
 //VS Velocity Baton
 //notes:Aegis Endgame Shopping {low Priority} - Role: energy area denial
-dimwishlist:item=1762785663&perks=776531651,2048641572
-dimwishlist:item=1762785663&perks=776531651,243981275
-dimwishlist:item=1762785663&perks=3523296417,2048641572
-dimwishlist:item=1762785663&perks=3523296417,243981275
-dimwishlist:item=1762785663&perks=3108830275,2048641572
-dimwishlist:item=1762785663&perks=3108830275,243981275
 dimwishlist:item=2452936816&perks=776531651,2048641572
 dimwishlist:item=2452936816&perks=776531651,2396489472
 dimwishlist:item=2452936816&perks=776531651,243981275
@@ -450,6 +441,12 @@ dimwishlist:item=2452936816&perks=3523296417,243981275
 dimwishlist:item=2452936816&perks=3108830275,2048641572
 dimwishlist:item=2452936816&perks=3108830275,2396489472
 dimwishlist:item=2452936816&perks=3108830275,243981275
+dimwishlist:item=1762785663&perks=776531651,2048641572
+dimwishlist:item=1762785663&perks=776531651,243981275
+dimwishlist:item=1762785663&perks=3523296417,2048641572
+dimwishlist:item=1762785663&perks=3523296417,243981275
+dimwishlist:item=1762785663&perks=3108830275,2048641572
+dimwishlist:item=1762785663&perks=3108830275,243981275
 
 
 //Modified B-7 Pistol
@@ -462,15 +459,15 @@ dimwishlist:item=1872906663&perks=3824105627,2922950962
 
 //Compact Defender
 //notes:Aegis Endgame Shopping {low Priority} - Role: energy legendary primary
-dimwishlist:item=2819552809&perks=2048641572,776531651
 dimwishlist:item=2659286158&perks=2048641572,776531651
+dimwishlist:item=2819552809&perks=2048641572,776531651
 
 
 //Adamantite
 //notes:Aegis Endgame Shopping {low Priority} - Role: kinetic support auto
+dimwishlist:item=2987244302&perks=923806249,243981275
 dimwishlist:item=3229982889&perks=923806249,243981275
 dimwishlist:item=3485029080&perks=923806249,243981275
-dimwishlist:item=2987244302&perks=923806249,243981275
 dimwishlist:item=601574723&perks=923806249,243981275
 
 
@@ -493,23 +490,21 @@ dimwishlist:item=2697143634&perks=3700496672,1134488199
 
 //Alethonym
 //notes:Aegis Endgame Shopping {low Priority} - Role: ammo generator
-dimwishlist:item=2350354266&perks=,
+dimwishlist:item=2350354266
 
 
 //Khvostov 7G-0X
 //notes:Aegis Endgame Shopping {low Priority} - Role: exotic kinetic primary
-dimwishlist:item=4129629253&perks=,
+dimwishlist:item=4129629253
 
 
 //Anarchy
 //notes:Aegis Endgame Shopping {low Priority} - Role: exotic tick heavy
-dimwishlist:item=2376481550&perks=,
+dimwishlist:item=2376481550
 
 
 //Corrective Measure
 //notes:Aegis Endgame Shopping {niche Priority} - Role: add clear LMG
-dimwishlist:item=471518543&perks=3523296417,4049631843
-dimwishlist:item=3796510434&perks=3523296417,4049631843
 dimwishlist:item=3654744298&perks=3523296417,557221067
 dimwishlist:item=3654744298&perks=3523296417,1464081238
 dimwishlist:item=3654744298&perks=3523296417,4049631843
@@ -519,6 +514,7 @@ dimwishlist:item=3654744298&perks=2048641572,4049631843
 dimwishlist:item=3654744298&perks=3201496230,557221067
 dimwishlist:item=3654744298&perks=3201496230,1464081238
 dimwishlist:item=3654744298&perks=3201496230,4049631843
+dimwishlist:item=471518543&perks=3523296417,4049631843
 dimwishlist:item=2334480463&perks=3523296417,557221067
 dimwishlist:item=2334480463&perks=3523296417,1464081238
 dimwishlist:item=2334480463&perks=3523296417,4049631843
@@ -528,13 +524,14 @@ dimwishlist:item=2334480463&perks=2048641572,4049631843
 dimwishlist:item=2334480463&perks=3201496230,557221067
 dimwishlist:item=2334480463&perks=3201496230,1464081238
 dimwishlist:item=2334480463&perks=3201496230,4049631843
+dimwishlist:item=3796510434&perks=3523296417,4049631843
 
 
 //Lingering Dread
 //notes:Aegis Endgame Shopping {niche Priority} - Role: blinding GL
-dimwishlist:item=2026087437&perks=3300816228,2978966579
 dimwishlist:item=1745368385&perks=3300816228,1439600632
 dimwishlist:item=1745368385&perks=3300816228,2978966579
+dimwishlist:item=2026087437&perks=3300816228,2978966579
 
 
 //Chivalric Fire
@@ -596,16 +593,16 @@ dimwishlist:item=334964261&perks=3700496672,3038247973
 
 //Refusal of the Call
 //notes:Aegis Endgame Shopping {niche Priority} - Role: kinetic glaive
-dimwishlist:item=3269398063&perks=1782407750,1966281507
-dimwishlist:item=25228802&perks=1782407750,1966281507
 dimwishlist:item=2671849376&perks=1782407750,1966281507
-dimwishlist:item=2755584425&perks=1782407750,1966281507
+dimwishlist:item=3269398063&perks=1782407750,1966281507
 dimwishlist:item=1541324871&perks=923806249,3640170453
 dimwishlist:item=1541324871&perks=923806249,1966281507
 dimwishlist:item=1541324871&perks=1782407750,3640170453
 dimwishlist:item=1541324871&perks=1782407750,1966281507
 dimwishlist:item=1541324871&perks=2396489472,3640170453
 dimwishlist:item=1541324871&perks=2396489472,1966281507
+dimwishlist:item=2755584425&perks=1782407750,1966281507
+dimwishlist:item=25228802&perks=1782407750,1966281507
 
 
 //Ecliptic Distaff
@@ -624,11 +621,6 @@ dimwishlist:item=1942143745&perks=3800201097,1134488199
 
 //New Pacific Epitaph
 //notes:Aegis Endgame Shopping {niche Priority} - Role: kinetic wave frame
-dimwishlist:item=1125217994&perks=3108830275,3201496230
-dimwishlist:item=2059741649&perks=3108830275,3201496230
-dimwishlist:item=233402416&perks=3108830275,3201496230
-dimwishlist:item=492673102&perks=3108830275,3201496230
-dimwishlist:item=3185151619&perks=3108830275,3201496230
 dimwishlist:item=2988180391&perks=2396489472,3201496230
 dimwishlist:item=2988180391&perks=2396489472,2922950962
 dimwishlist:item=2988180391&perks=2396489472,113508675
@@ -638,14 +630,15 @@ dimwishlist:item=2988180391&perks=3108830275,113508675
 dimwishlist:item=2988180391&perks=1421772400,3201496230
 dimwishlist:item=2988180391&perks=1421772400,2922950962
 dimwishlist:item=2988180391&perks=1421772400,113508675
+dimwishlist:item=492673102&perks=3108830275,3201496230
+dimwishlist:item=1125217994&perks=3108830275,3201496230
+dimwishlist:item=2059741649&perks=3108830275,3201496230
+dimwishlist:item=3185151619&perks=3108830275,3201496230
+dimwishlist:item=233402416&perks=3108830275,3201496230
 
 
 //Forbearance
 //notes:Aegis Endgame Shopping {niche Priority} (BRAVE version) - Role: energy wave frame
-dimwishlist:item=613334176&perks=3108830275,2396489472
-dimwishlist:item=4038592169&perks=3108830275,2396489472
-dimwishlist:item=568611921&perks=3108830275,2396489472
-dimwishlist:item=568611921&perks=3108830275,2109543898
 dimwishlist:item=2480074702&perks=3108830275,2396489472
 dimwishlist:item=2480074702&perks=3108830275,2109543898
 dimwishlist:item=3736001860&perks=3201496230,2396489472
@@ -657,15 +650,17 @@ dimwishlist:item=3736001860&perks=1421772400,2173046394
 dimwishlist:item=3736001860&perks=3108830275,2396489472
 dimwishlist:item=3736001860&perks=3108830275,2109543898
 dimwishlist:item=3736001860&perks=3108830275,2173046394
+dimwishlist:item=568611921&perks=3108830275,2396489472
+dimwishlist:item=568611921&perks=3108830275,2109543898
+dimwishlist:item=613334176&perks=3108830275,2396489472
+dimwishlist:item=4038592169&perks=3108830275,2396489472
 
 
 //Bastion
 //notes:Aegis Endgame Shopping {niche Priority} - Role: exotic melee buff
-dimwishlist:item=2415517654&perks=,
+dimwishlist:item=2415517654
 
 
 //Collective Obligation
 //notes:Aegis Endgame Shopping {niche Priority} - Role: exotic energy primary
-dimwishlist:item=3505113722&perks=,
-
-
+dimwishlist:item=3505113722

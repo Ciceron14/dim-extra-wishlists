@@ -3,348 +3,346 @@ description:Special weapons rated D tier or lower are marked as Trash. S or A ti
 
 //Deafening Whisper
 //notes:D Tier. Aegis Recommended alternative(s): VS Velocity Baton, Wilderflight
-dimwishlist:item=-981718087&perks=
+dimwishlist:item=-981718087
 
 
 //Prodigal Return
 //notes:D Tier. Aegis Recommended alternative(s): Psychopomp, Theodolite, Forbearance: BRAVE version
-dimwishlist:item=-268260373&perks=
+dimwishlist:item=-268260373
 
 
 //Truthteller
 //notes:D Tier. Aegis Recommended alternative(s): VS Velocity Baton, Wilderflight
-dimwishlist:item=-1946491241&perks=
-dimwishlist:item=-3252697558&perks=
-dimwishlist:item=-447296102&perks=
+dimwishlist:item=-3252697558
+dimwishlist:item=-447296102
+dimwishlist:item=-1946491241
 
 
 //Nox Sidereal IV
 //notes:D Tier. Weak Combo: Aegis has not listed A or S tier alternatives for Stasis Fusions
-dimwishlist:item=-2875763009&perks=
-dimwishlist:item=-74733286&perks=
+dimwishlist:item=-2875763009
+dimwishlist:item=-74733286
 
 
 //Cruoris FR4
 //notes:D Tier. Aegis Recommended alternative(s): The Wizened Rebuke, Loaded Question, Techeun Force, Midha's Reckoning
-dimwishlist:item=-891996636&perks=
+dimwishlist:item=-891996636
 
 
 //Iota Draconis
 //notes:D Tier. Aegis Recommended alternative(s): The Eremite, Cartesian Coordinate
-dimwishlist:item=-3044460004&perks=
+dimwishlist:item=-3044460004
 
 
 //Exile's Curse
 //notes:D Tier. Aegis Recommended alternative(s): The Eremite, Cartesian Coordinate
-dimwishlist:item=-276080079&perks=
-dimwishlist:item=-679281855&perks=
-dimwishlist:item=-1117787139&perks=
+dimwishlist:item=-679281855
+dimwishlist:item=-1117787139
+dimwishlist:item=-276080079
 
 
 //Likely Suspect
 //notes:D Tier. Aegis Recommended alternative(s): Glacioclasm, Monody-44
-dimwishlist:item=-1994645182&perks=
+dimwishlist:item=-1994645182
 
 
 //Coriolis Force
 //notes:D Tier. Aegis Recommended alternative(s): Glacioclasm, Monody-44
-dimwishlist:item=-3512349612&perks=
-dimwishlist:item=-856316142&perks=
+dimwishlist:item=-3512349612
+dimwishlist:item=-856316142
 
 
 //Snorri FR5
 //notes:E Tier. Aegis Recommended alternative(s): Glacioclasm, Monody-44
-dimwishlist:item=-4114929480&perks=
+dimwishlist:item=-4114929480
 
 
 //Hollow Words
 //notes:E Tier. Aegis Recommended alternative(s): The Wizened Rebuke, Loaded Question, Techeun Force, Midha's Reckoning
-dimwishlist:item=-607191995&perks=
-dimwishlist:item=-342027677&perks=
+dimwishlist:item=-342027677
+dimwishlist:item=-607191995
 
 
 //Trinary System
 //notes:E Tier. Aegis Recommended alternative(s): The Eremite, Cartesian Coordinate
-dimwishlist:item=-3258665412&perks=
+dimwishlist:item=-3258665412
 
 
 //Timelines' Vertex
 //notes:E Tier. Aegis Recommended alternative(s): The Eremite, Cartesian Coordinate
-dimwishlist:item=-1006783454&perks=
-dimwishlist:item=-3055192515&perks=
+dimwishlist:item=-3055192515
+dimwishlist:item=-1006783454
 
 
 //The Epicurean
 //notes:E Tier. Aegis Recommended alternative(s): Glacioclasm, Monody-44
-dimwishlist:item=-2263839058&perks=
-dimwishlist:item=-4124357815&perks=
+dimwishlist:item=-2263839058
+dimwishlist:item=-4124357815
 
 
 //Fortissimo-11
 //notes:D Tier. Aegis Recommended alternative(s): Threat Level, Perfect Paradox, Heritage, Imperial Decree
-dimwishlist:item=-2821430069&perks=
-dimwishlist:item=-963732595&perks=
+dimwishlist:item=-2821430069
+dimwishlist:item=-963732595
 
 
 //Nessa's Oblation
 //notes:D Tier. Aegis Recommended alternative(s): Basso Ostinato, Unvoiced, A Sudden Death: RotN version, A Sudden Death, Pure Recollection
-dimwishlist:item=-135029084&perks=
-dimwishlist:item=-522366885&perks=
+dimwishlist:item=-135029084
+dimwishlist:item=-522366885
 
 
 //Supercluster
 //notes:D Tier. Aegis Recommended alternative(s): Until Its Return
-dimwishlist:item=-92459755&perks=
+dimwishlist:item=-92459755
 
 
 //Without Remorse
 //notes:D Tier. Aegis Recommended alternative(s): Felwinter's Lie, IKELOS_SG_v1.0.3
-dimwishlist:item=-1478986057&perks=
+dimwishlist:item=-1478986057
 
 
 //Retold Tale
 //notes:D Tier. Aegis Recommended alternative(s): Basso Ostinato, Unvoiced, A Sudden Death: RotN version, A Sudden Death, Pure Recollection
-dimwishlist:item=-346136302&perks=
-dimwishlist:item=-871900124&perks=
-dimwishlist:item=-3442151842&perks=
+dimwishlist:item=-3442151842
+dimwishlist:item=-346136302
+dimwishlist:item=-871900124
 
 
 //Wastelander M5
 //notes:D Tier. Aegis Recommended alternative(s): Threat Level, Perfect Paradox, Heritage, Imperial Decree
-dimwishlist:item=-1679868061&perks=
+dimwishlist:item=-1679868061
 
 
 //Retrofuturist
 //notes:D Tier. Aegis Recommended alternative(s): Basso Ostinato, Unvoiced, A Sudden Death: RotN version, A Sudden Death, Pure Recollection
-dimwishlist:item=-1402766122&perks=
-dimwishlist:item=-1325579289&perks=
-dimwishlist:item=-1612781792&perks=
-dimwishlist:item=-3688176697&perks=
+dimwishlist:item=-3688176697
+dimwishlist:item=-1325579289
+dimwishlist:item=-1402766122
+dimwishlist:item=-1612781792
 
 
 //Ragnhild-D
 //notes:D Tier. Aegis Recommended alternative(s): Threat Level, Perfect Paradox, Heritage, Imperial Decree
-dimwishlist:item=-4225322581&perks=
+dimwishlist:item=-4225322581
 
 
 //Hand in Hand
 //notes:D Tier. Aegis Recommended alternative(s): Found Verdict, The Deicide, Arcane Embrace
-dimwishlist:item=-664109750&perks=
-dimwishlist:item=-4138415948&perks=
+dimwishlist:item=-4138415948
+dimwishlist:item=-664109750
 
 
 //The Comedian
 //notes:D Tier. Aegis Recommended alternative(s): Basso Ostinato, Unvoiced, A Sudden Death: RotN version, A Sudden Death, Pure Recollection
-dimwishlist:item=-1028582252&perks=
-dimwishlist:item=-2443900757&perks=
+dimwishlist:item=-1028582252
+dimwishlist:item=-2443900757
 
 
 //Mindbender's Ambition
 //notes:D Tier. Aegis Recommended alternative(s): Felwinter's Lie, IKELOS_SG_v1.0.3
-dimwishlist:item=-1094005544&perks=
-dimwishlist:item=-912150785&perks=
-dimwishlist:item=-1586231351&perks=
-dimwishlist:item=-2074041946&perks=
-dimwishlist:item=-4117693024&perks=
-dimwishlist:item=-951529995&perks=
+dimwishlist:item=-4117693024
+dimwishlist:item=-951529995
+dimwishlist:item=-1094005544
+dimwishlist:item=-1586231351
+dimwishlist:item=-912150785
+dimwishlist:item=-2074041946
 
 
 //Deadlock
 //notes:D Tier. Aegis Recommended alternative(s): One Small Step
-dimwishlist:item=-2035738085&perks=
-dimwishlist:item=-3926987546&perks=
+dimwishlist:item=-3926987546
+dimwishlist:item=-2035738085
 
 
 //No Reprieve
 //notes:E Tier. Aegis Recommended alternative(s): One Small Step
-dimwishlist:item=-2531963421&perks=
+dimwishlist:item=-2531963421
 
 
 //Legato-11
 //notes:E Tier. Aegis Recommended alternative(s): Felwinter's Lie, IKELOS_SG_v1.0.3
-dimwishlist:item=-3753063346&perks=
+dimwishlist:item=-3753063346
 
 
 //First In, Last Out
 //notes:E Tier. Aegis Recommended alternative(s): Found Verdict, The Deicide, Arcane Embrace
-dimwishlist:item=-3616586446&perks=
-dimwishlist:item=-515224227&perks=
+dimwishlist:item=-3616586446
+dimwishlist:item=-515224227
 
 
 //Bonechiller
 //notes:E Tier. Aegis Recommended alternative(s): Basso Ostinato, Unvoiced, A Sudden Death: RotN version, A Sudden Death, Pure Recollection
-dimwishlist:item=-4037745684&perks=
-dimwishlist:item=-1529367715&perks=
+dimwishlist:item=-4037745684
+dimwishlist:item=-1529367715
 
 
 //The Inquisitor
 //notes:E Tier. Aegis Recommended alternative(s): Found Verdict, The Deicide, Arcane Embrace
-dimwishlist:item=-2185327324&perks=
-dimwishlist:item=-2307365&perks=
-dimwishlist:item=-2653171212&perks=
-dimwishlist:item=-825554997&perks=
-dimwishlist:item=-51129316&perks=
-dimwishlist:item=-2330860573&perks=
-dimwishlist:item=-1185633760&perks=
+dimwishlist:item=-2185327324
+dimwishlist:item=-2653171212
+dimwishlist:item=-51129316
+dimwishlist:item=-1185633760
+dimwishlist:item=-2330860573
+dimwishlist:item=-2307365
+dimwishlist:item=-825554997
 
 
 //Riiswalker
 //notes:E Tier. Aegis Recommended alternative(s): Threat Level, Perfect Paradox, Heritage, Imperial Decree
-dimwishlist:item=-108221785&perks=
-dimwishlist:item=-1764868900&perks=
-dimwishlist:item=-557165046&perks=
-dimwishlist:item=-1435062001&perks=
+dimwishlist:item=-108221785
+dimwishlist:item=-557165046
+dimwishlist:item=-1435062001
+dimwishlist:item=-1764868900
 
 
 //Toil and Trouble
 //notes:F Tier. Aegis Recommended alternative(s): Threat Level, Perfect Paradox, Heritage, Imperial Decree
-dimwishlist:item=-2957367743&perks=
+dimwishlist:item=-2957367743
 
 
 //Wishbringer
 //notes:F Tier. Aegis Recommended alternative(s): Felwinter's Lie, IKELOS_SG_v1.0.3
-dimwishlist:item=-3190698551&perks=
-dimwishlist:item=-3356526253&perks=
+dimwishlist:item=-3190698551
+dimwishlist:item=-3356526253
 
 
 //Keen Thistle
 //notes:D Tier. Aegis Recommended alternative(s): Omniscient Eye, Last Foray
-dimwishlist:item=-1893967086&perks=
-dimwishlist:item=-3503560035&perks=
-dimwishlist:item=-2499834164&perks=
+dimwishlist:item=-2499834164
+dimwishlist:item=-1893967086
+dimwishlist:item=-3503560035
 
 
 //Shoreline Dissident
 //notes:D Tier. Aegis Recommended alternative(s): Father's Sins
-dimwishlist:item=-1193318082&perks=
+dimwishlist:item=-1193318082
 
 
 //Occluded Finality
 //notes:D Tier. Aegis Recommended alternative(s): The Helmsman, Rapid Growth, Adored, Apostate
-dimwishlist:item=-852551895&perks=
-dimwishlist:item=-3434507093&perks=
-dimwishlist:item=-3104013318&perks=
+dimwishlist:item=-3104013318
+dimwishlist:item=-3434507093
+dimwishlist:item=-852551895
 
 
 //A Distant Pull
 //notes:D Tier. Aegis Recommended alternative(s): Conspiracy Honed, Critical Anomaly
-dimwishlist:item=-1769847435&perks=
+dimwishlist:item=-1769847435
 
 
 //Silicon Neuroma
 //notes:D Tier. Aegis Recommended alternative(s): Something Something, Praedyth's Revenge, Succession, Succession: BRAVE version
-dimwishlist:item=-3355385170&perks=
-dimwishlist:item=-1387987271&perks=
-dimwishlist:item=-990416096&perks=
+dimwishlist:item=-3355385170
+dimwishlist:item=-990416096
+dimwishlist:item=-1387987271
 
 
 //Albruna-D
 //notes:D Tier. Aegis Recommended alternative(s): The Helmsman, Rapid Growth, Adored, Apostate
-dimwishlist:item=-676270382&perks=
+dimwishlist:item=-676270382
 
 
 //Gallu RR3
 //notes:D Tier. Aegis Recommended alternative(s): The Helmsman, Rapid Growth, Adored, Apostate
-dimwishlist:item=-617501162&perks=
+dimwishlist:item=-617501162
 
 
 //Frozen Orbit
 //notes:D Tier. Aegis Recommended alternative(s): Father's Sins
-dimwishlist:item=-3473290087&perks=
-dimwishlist:item=-1516542120&perks=
-dimwishlist:item=-232119851&perks=
+dimwishlist:item=-3473290087
+dimwishlist:item=-232119851
+dimwishlist:item=-1516542120
 
 
 //Twilight Oath
 //notes:D Tier. Aegis Recommended alternative(s): Omniscient Eye, Last Foray
-dimwishlist:item=-3297863558&perks=
-dimwishlist:item=-1874424704&perks=
-dimwishlist:item=-268357178&perks=
+dimwishlist:item=-3297863558
+dimwishlist:item=-268357178
+dimwishlist:item=-1874424704
 
 
 //Mechabre
 //notes:D Tier. Aegis Recommended alternative(s): The Helmsman, Rapid Growth, Adored, Apostate
-dimwishlist:item=-1280894514&perks=
-dimwishlist:item=-3871226707&perks=
-dimwishlist:item=-2477980485&perks=
-dimwishlist:item=-3023280734&perks=
+dimwishlist:item=-2477980485
+dimwishlist:item=-3023280734
+dimwishlist:item=-3871226707
+dimwishlist:item=-1280894514
 
 
 //Persuader
 //notes:E Tier. Aegis Recommended alternative(s): Father's Sins
-dimwishlist:item=-2290863050&perks=
-dimwishlist:item=-4083045006&perks=
-dimwishlist:item=-781498181&perks=
+dimwishlist:item=-2290863050
+dimwishlist:item=-4083045006
+dimwishlist:item=-781498181
 
 
 //Mercurial Overreach
 //notes:E Tier. Aegis Recommended alternative(s): The Helmsman, Rapid Growth, Adored, Apostate
-dimwishlist:item=-2073794990&perks=
-dimwishlist:item=-4257236930&perks=
+dimwishlist:item=-4257236930
+dimwishlist:item=-2073794990
 
 
 //Sole Survivor
 //notes:E Tier. Aegis Recommended alternative(s): The Helmsman, Rapid Growth, Adored, Apostate
-dimwishlist:item=-1115104187&perks=
-dimwishlist:item=-1150492185&perks=
-dimwishlist:item=-2920648677&perks=
+dimwishlist:item=-2920648677
+dimwishlist:item=-1115104187
+dimwishlist:item=-1150492185
 
 
 //Thoughtless
 //notes:E Tier. Aegis Recommended alternative(s): Conspiracy Honed, Critical Anomaly
-dimwishlist:item=-4067556514&perks=
+dimwishlist:item=-4067556514
 
 
 //Distant Tumulus
 //notes:E Tier. Aegis Recommended alternative(s): Omniscient Eye, Last Foray
-dimwishlist:item=-2738174948&perks=
-dimwishlist:item=-2807687156&perks=
+dimwishlist:item=-2738174948
+dimwishlist:item=-2807687156
 
 
 //The Long Walk
 //notes:E Tier. Aegis Recommended alternative(s): Omniscient Eye, Last Foray
-dimwishlist:item=-3326850591&perks=
-dimwishlist:item=-174804902&perks=
+dimwishlist:item=-3326850591
+dimwishlist:item=-174804902
 
 
 //Bite of the Fox
 //notes:E Tier. Aegis Recommended alternative(s): Something Something, Praedyth's Revenge, Succession, Succession: BRAVE version
-dimwishlist:item=-1403800851&perks=
-dimwishlist:item=-3169616514&perks=
-dimwishlist:item=-2851703775&perks=
+dimwishlist:item=-2851703775
+dimwishlist:item=-3169616514
+dimwishlist:item=-1403800851
 
 
 //Shepherd's Watch
 //notes:E Tier. Aegis Recommended alternative(s): Something Something, Praedyth's Revenge, Succession, Succession: BRAVE version
-dimwishlist:item=-3743729616&perks=
-dimwishlist:item=-3312073053&perks=
+dimwishlist:item=-3312073053
+dimwishlist:item=-3743729616
 
 
 //Far Future
 //notes:E Tier. Aegis Recommended alternative(s): Omniscient Eye, Last Foray
-dimwishlist:item=-893527433&perks=
+dimwishlist:item=-893527433
 
 
 //The Domino
 //notes:F Tier. Aegis Recommended alternative(s): Omniscient Eye, Last Foray
-dimwishlist:item=-4272442416&perks=
-dimwishlist:item=-2800870005&perks=
+dimwishlist:item=-2800870005
+dimwishlist:item=-4272442416
 
 
 //Beloved
 //notes:F Tier. Aegis Recommended alternative(s): Omniscient Eye, Last Foray
-dimwishlist:item=-3107853529&perks=
-dimwishlist:item=-4190932264&perks=
+dimwishlist:item=-3107853529
+dimwishlist:item=-4190932264
 
 
 //Widow's Bite
 //notes:F Tier. Aegis Recommended alternative(s): Omniscient Eye, Last Foray
-dimwishlist:item=-1271343896&perks=
-dimwishlist:item=-3312073055&perks=
+dimwishlist:item=-3312073055
+dimwishlist:item=-1271343896
 
 
 //Long Shadow
 //notes:F Tier. Aegis Recommended alternative(s): Something Something, Praedyth's Revenge, Succession, Succession: BRAVE version
-dimwishlist:item=-3745990145&perks=
-
-
+dimwishlist:item=-3745990145
