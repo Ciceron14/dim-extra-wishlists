@@ -3,160 +3,163 @@ description:Power weapons rated D tier or lower are marked as Trash. S or A tier
 
 //Memory Interdict
 //notes:D Tier. Aegis Recommended alternative(s): Edge Transit: BRAVE version, Regnant
-dimwishlist:item=-3165547384&perks=
-dimwishlist:item=-3329842376&perks=
+dimwishlist:item=-3165547384
+dimwishlist:item=-3329842376
 
 
 //Crowd Pleaser
 //notes:D Tier. Aegis Recommended alternative(s): Edge Transit: BRAVE version, Regnant
-dimwishlist:item=-3565520715&perks=
+dimwishlist:item=-3565520715
 
 
 //Blast Battue
 //notes:D Tier. Aegis Recommended alternative(s): Doomsday, Bitter/Sweet
-dimwishlist:item=-2453357042&perks=
+dimwishlist:item=-2453357042
 
 
 //Berenger's Memory
 //notes:D Tier. Aegis Recommended alternative(s): Edge Transit: BRAVE version, Regnant
-dimwishlist:item=-407621213&perks=
-dimwishlist:item=-1983332562&perks=
+dimwishlist:item=-407621213
+dimwishlist:item=-1983332562
 
 
 //Threaded Needle
 //notes:D Tier. Aegis Recommended alternative(s): Eyes Unveiled, Taipan-4fr
-dimwishlist:item=-3075224551&perks=
+dimwishlist:item=-3075224551
 
 
 //Boomslang-4fr
 //notes:D Tier. Aegis Recommended alternative(s): Line in the Sand
-dimwishlist:item=-3926153598&perks=
+dimwishlist:item=-3926153598
 
 
 //Fire and Forget
 //notes:D Tier. Aegis Recommended alternative(s): Reed's Regret
-dimwishlist:item=-2272041093&perks=
+dimwishlist:item=-2272041093
 
 
 //Tarantula
 //notes:E Tier. Aegis Recommended alternative(s): Line in the Sand
-dimwishlist:item=-3335343363&perks=
-dimwishlist:item=-2502422775&perks=
+dimwishlist:item=-2502422775
+dimwishlist:item=-3335343363
 
 
 //Corsair's Wrath
 //notes:E Tier. Aegis Recommended alternative(s): Cataclysmic
-dimwishlist:item=-2714022207&perks=
+dimwishlist:item=-2714022207
 
 
 //Qua Furor V
 //notes:D Tier. Aegis Recommended alternative(s): Chain of Command, Ulterior Observation, Qullim's Terminus
-dimwishlist:item=-751880654&perks=
+dimwishlist:item=-751880654
 
 
 //Planck's Stride
 //notes:D Tier. Aegis Recommended alternative(s): Song of Ir Yût, Terminus Horizon: RotN version, Terminus Horizon, Seventh Seraph SAW
-dimwishlist:item=-820890091&perks=
+dimwishlist:item=-820890091
 
 
 //Eleatic Principle
 //notes:D Tier. Aegis Recommended alternative(s): Song of Ir Yût, Terminus Horizon: RotN version, Terminus Horizon, Seventh Seraph SAW
-dimwishlist:item=-105306149&perks=
+dimwishlist:item=-105306149
 
 
 //THE SWARM
 //notes:D Tier. Aegis Recommended alternative(s): Song of Ir Yût, Terminus Horizon: RotN version, Terminus Horizon, Seventh Seraph SAW
-dimwishlist:item=-47772649&perks=
-dimwishlist:item=-3836861464&perks=
-dimwishlist:item=-2759590322&perks=
-dimwishlist:item=-566740455&perks=
+dimwishlist:item=-2759590322
+dimwishlist:item=-47772649
+dimwishlist:item=-3836861464
+dimwishlist:item=-566740455
 
 
 //Hoosegow
 //notes:D Tier. Aegis Recommended alternative(s): The Hothead, Heretic
-dimwishlist:item=-3669616453&perks=
-dimwishlist:item=-417474224&perks=
+dimwishlist:item=-3669616453
+dimwishlist:item=-417474224
 
 
 //Blowout
 //notes:D Tier. Aegis Recommended alternative(s): The Hothead, Heretic
-dimwishlist:item=-1903182562&perks=
+dimwishlist:item=-1903182562
 
 
 //Code Duello
 //notes:D Tier. Aegis Recommended alternative(s): Hezen Vengeance, Apex Predator, Roar of the Bear
-dimwishlist:item=-2496242052&perks=
+dimwishlist:item=-2496242052
 
 
 //Bump in the Night
 //notes:D Tier. Aegis Recommended alternative(s): The When and Where, Cold Comfort: RotN version
-dimwishlist:item=-1959650777&perks=
+dimwishlist:item=-1959650777
 
 
 //Palmyra-B
 //notes:D Tier. Aegis Recommended alternative(s): The When and Where, Cold Comfort: RotN version
-dimwishlist:item=-3489657138&perks=
+dimwishlist:item=-3489657138
 
 
 //Royal Entry
 //notes:D Tier. Aegis Recommended alternative(s): Bellowing Giant, Red Herring
-dimwishlist:item=-2448907086&perks=
+dimwishlist:item=-2448907086
 
 
 //Shining Sphere
 //notes:E Tier. Aegis Recommended alternative(s): The Hothead, Heretic
-dimwishlist:item=-432716552&perks=
-dimwishlist:item=-136525518&perks=
+dimwishlist:item=-136525518
+dimwishlist:item=-432716552
 
 
 //Crown-Splitter
 //notes:D Tier. Aegis Recommended alternative(s): Sullen Claw, Chivalric Fire, Falling Guillotine: BRAVE version, Stryker's Sure-Hand
-dimwishlist:item=-2782325302&perks=
-dimwishlist:item=-1180270694&perks=
+dimwishlist:item=-2782325302
+dimwishlist:item=-1180270694
 
 
 //Caretaker
 //notes:D Tier. Aegis Recommended alternative(s): False Idols, Terciopelo-4bl, Abide the Return, Sola's Scar
-dimwishlist:item=-2508948099&perks=
+dimwishlist:item=-2508948099
 
 
 //Honor's Edge
 //notes:D Tier. Aegis Recommended alternative(s): Nasreddin, Bequest, Hardline Cut, Night Terror, Hero of Ages, Temptation's Hook
-dimwishlist:item=-2276266837&perks=
-dimwishlist:item=-2857348871&perks=
+dimwishlist:item=-2276266837
+dimwishlist:item=-2857348871
 
 
 //Death's Razor
 //notes:D Tier. Aegis Recommended alternative(s): Sullen Claw, Chivalric Fire, Falling Guillotine: BRAVE version, Stryker's Sure-Hand
-dimwishlist:item=-3371413056&perks=
-dimwishlist:item=-569799274&perks=
+dimwishlist:item=-3371413056
+dimwishlist:item=-569799274
+
+
+//Falling Guillotine
+//notes:D Tier. Aegis Recommended alternative(s): Sullen Claw, Chivalric Fire, Falling Guillotine: BRAVE version, Stryker's Sure-Hand
+dimwishlist:item=-614426548
 
 
 //Eternity's Edge
 //notes:D Tier. Aegis Recommended alternative(s): False Idols, Terciopelo-4bl, Abide the Return, Sola's Scar
-dimwishlist:item=-2782325301&perks=
-dimwishlist:item=-1180270693&perks=
+dimwishlist:item=-2782325301
+dimwishlist:item=-1180270693
 
 
 //Throne-Cleaver
 //notes:E Tier. Aegis Recommended alternative(s): False Idols, Terciopelo-4bl, Abide the Return, Sola's Scar
-dimwishlist:item=-3371413059&perks=
-dimwishlist:item=-569799273&perks=
+dimwishlist:item=-3371413059
+dimwishlist:item=-569799273
 
 
 //Quickfang
 //notes:E Tier. Aegis Recommended alternative(s): Sullen Claw, Chivalric Fire, Falling Guillotine: BRAVE version, Stryker's Sure-Hand
-dimwishlist:item=-2782325300&perks=
-dimwishlist:item=-1180270692&perks=
+dimwishlist:item=-2782325300
+dimwishlist:item=-1180270692
 
 
 //Razor's Edge
 //notes:E Tier. Aegis Recommended alternative(s): Sullen Claw, Chivalric Fire, Falling Guillotine: BRAVE version, Stryker's Sure-Hand
-dimwishlist:item=-1796949035&perks=
+dimwishlist:item=-1796949035
 
 
 //Thin Precipice
 //notes:F Tier. Aegis Recommended alternative(s): Abyssal Edge, Eighty-Six
-dimwishlist:item=-4066778670&perks=
-
-
+dimwishlist:item=-4066778670
